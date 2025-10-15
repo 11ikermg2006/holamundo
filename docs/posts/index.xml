@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Mi sitio con Hugo</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on Mi sitio con Hugo</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>es</language>
+    <lastBuildDate>Wed, 15 Oct 2025 15:06:11 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sobre Mi</title>
+      <link>http://localhost:1313/posts/sobre-mi/</link>
+      <pubDate>Wed, 15 Oct 2025 15:06:11 +0000</pubDate>
+      <guid>http://localhost:1313/posts/sobre-mi/</guid>
+      <description>Sobre mi Hola, soy Iker Martinez Garcia, estudiante de ASIR.&#xA;Mis intereses: Desarrollo web\ Tecnologias open source Aprendizaje continuo Enlaces utiles: GitHub Documentacion de Hugo Volver al inicio&#xA;Leer primera entrada</description>
+    </item>
+    <item>
+      <title>Bienvenida</title>
+      <link>http://localhost:1313/posts/bienvenida/</link>
+      <pubDate>Wed, 15 Oct 2025 15:05:42 +0000</pubDate>
+      <guid>http://localhost:1313/posts/bienvenida/</guid>
+      <description>Bienvenidos a mi blog Esta es mi primera entrada en Hugo. Generada desde Markdown.&#xA;Lo que voy a aprender: Desarrollo web Markdown Git y GitHub Despliegue continuo Puedes volver a la pagina principal&#xA;Conoce mas sobre mi</description>
+    </item>
+  </channel>
+</rss>

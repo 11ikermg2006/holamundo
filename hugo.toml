@@ -1,0 +1,8 @@
+baseURL = 'http://localhost:1313/'
+languageCode = 'es'
+title = 'Mi sitio con Hugo'
+theme = 'mainroad'
+publishDir = 'docs'
+
+[params]
+	description = 'Web estatica de ejemplo con Hugo'
